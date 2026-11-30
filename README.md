@@ -2,6 +2,32 @@
 
 Laporan Stock Opname (SO) harian resto - file utama: **TGRGEL.xlsx**
 
+## FITUR BARU (v3): Analisa Kasus Deviasi - Kamus Diagnosis Penyebab
+
+Sheet baru `ANALISA KASUS DEVIASI` (tab paling kanan, warna merah bata): referensi statis untuk menebak penyebab deviasi dari polanya, pendamping sheet `CEK DEVIASI HARIAN` dan `ANALISA ANOMALI`. Tanpa input, tanpa formula - aman dicetak sebagai pedoman di area kerja.
+
+### Isi sheet (mengikuti subbab 8.1 - 8.8)
+
+| Bagian | Isi |
+|---|---|
+| 8.1 Peta kesalahan input | 9 jenis kesalahan input: dampak ke stok seharusnya + arah deviasi di laporan (POSITIF = surplus palsu, NEGATIF = loss palsu) |
+| 8.2 Kasus 1-7 | Kesalahan input barang masuk & keluar |
+| 8.3 Kasus 8-13 | Kesalahan input SO fisik harian |
+| 8.4 Kasus 14-17 | Kesalahan tanggal & cut-off, termasuk contoh angka simulasi (surplus palsu +500 yang hilang sendiri besoknya) |
+| 8.5 Kasus 18-24 | Kesalahan input waste, susut, trial, termasuk contoh tare (waste ditimbang masih termasuk kemasan) |
+| 8.6 Kasus 25-30 | Kesalahan input penjualan, POS, dan BOM |
+| 8.7 Kasus 31-34 | Kesalahan KONVERSI DATABASE dan stok awal |
+| 8.8 Membaca arah deviasi | 8 pola deviasi -> dugaan penyebab -> tempat cek pertama |
+
+### Cara pakai
+1. Baca pola deviasi di `CEK DEVIASI HARIAN` / `ANALISA ANOMALI` / `ANOMALI HARIAN`.
+2. Cocokkan dengan tabel pola di bagian 8.8.
+3. Periksa "Tempat Cek Pertama" pada tanggal kejadian.
+4. Telusuri detail gejala & pencegahan di tabel kasus 8.2-8.7.
+
+> Catatan teknis: sheet ditambahkan tanpa menyentuh sheet lain, pivot table, formula, maupun gambar yang sudah ada.
+
+
 ## FITUR BARU: Analisa Stock Anomali (v2)
 
 Ditambahkan langsung di dalam TGRGEL.xlsx, terhitung otomatis dari pivot `CEK DEVIASI HARIAN` + `STOK AKHIR SEHARUSNYA` (tidak ada input manual).
