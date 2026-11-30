@@ -6,6 +6,8 @@ Laporan Stock Opname (SO) harian resto - file utama: **TGRGEL.xlsx**
 
 Sheet baru `ANALISA KASUS DEVIASI` (tab paling kanan, warna merah bata): referensi statis untuk menebak penyebab deviasi dari polanya, pendamping sheet `CEK DEVIASI HARIAN` dan `ANALISA ANOMALI`. Tanpa input, tanpa formula - aman dicetak sebagai pedoman di area kerja.
 
+**Update: sekarang memakai VERSI SEDERHANA** - bahasa sehari-hari, kalimat pendek, mudah dibaca crew operasional, tanpa mengurangi isi analisa (tetap 9 peta kesalahan + 34 kasus + 2 contoh angka + 8 pola deviasi). Istilah teknis dipersingkat: POSITIF ditulis PLUS (+), NEGATIF ditulis MINUS (-).
+
 ### Isi sheet (mengikuti subbab 8.1 - 8.8)
 
 | Bagian | Isi |
